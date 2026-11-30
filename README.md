@@ -3,9 +3,9 @@
 [![Java](https://img.shields.io/badge/Java-17+-orange.svg)](https://adoptium.net/zh-CN/temurin/releases)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.x-brightgreen.svg)](https://spring.io/projects/spring-boot)
 
-[![spacecloud](https://img.shields.io/badge/spacecloud-微服务实践-orange?style=for-the-badge&logo=spring)](https://github.com/javahongxi/spacecloud)
 [![jaws](https://img.shields.io/badge/jaws-轻量级RPC框架-blue?style=for-the-badge&logo=github)](https://github.com/javahongxi/jaws)
 [![sweet](https://img.shields.io/badge/sweet-Go_RPC框架-00ADD8?style=for-the-badge&logo=go)](https://github.com/javahongxi/sweet)
+[![babi](https://img.shields.io/badge/babi-AI_Agent-7C3AED?style=for-the-badge&logo=openai)](https://github.com/javahongxi/babi)
 
 Java生态研究(**Spring Boot**🔥 + **Redis**🔥 + **Dubbo**🔥 + **RocketMQ**🔥 + **Elasticsearch**🔥)
 - [Spring Boot](https://spring.io/projects/spring-boot) 提高生产力的利器
